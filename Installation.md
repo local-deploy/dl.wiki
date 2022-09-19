@@ -12,9 +12,7 @@ The script will check the dependencies, download and install the latest release.
 The executable file `dl` will be written to the user's home directory under the path `~/.local/bin/dl`. If the directory does not exist, it will be created.  
 The configuration files are placed in the `~/.config/dl/config-files/` directory.
 
-:::info
 During installation, the global variable `$PATH` is checked, if the directory `~/.local/bin/` is not specified in it, the script will add to the file `.bashrc` (or `.zshrc`) the line `PATH="$PATH:$HOME/.local/bin"`
-:::
 
 ## Manual installation
 Download and unpack the latest release (`tar.gz` archive) from the link [https://github.com/local-deploy/dl/releases](https://github.com/local-deploy/dl/releases)
