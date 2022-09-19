@@ -5,7 +5,6 @@ DL is a wrapper on top of Docker and docker-compose, no additional software or l
 Supported OS:
 - Linux (debian, ubuntu, linux mint, etc)
 - macOS (beta)
-[//]: # (- Windows &#40;via WSL2&#41;)
 
 Supported architectures:
 - x64
